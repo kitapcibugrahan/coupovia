@@ -6,20 +6,34 @@
     "dev": "next dev",
     "build": "next build",
     "start": "next start",
-    "lint": "eslint"
+    "lint": "eslint",
+    "db:apply-coupons": "node scripts/apply-coupons-migration.mjs",
+    "db:verify-coupons": "node scripts/verify-coupons-count.mjs"
   },
   "dependencies": {
+    "@supabase/supabase-js": "^2.110.8",
+    "cheerio": "^1.2.0",
+    "framer-motion": "^12.42.2",
     "next": "16.2.12",
+    "openai": "^6.49.0",
+    "playwright": "^1.62.0",
+    "posthog-js": "^1.407.2",
     "react": "19.2.4",
-    "react-dom": "19.2.4"
+    "react-dom": "19.2.4",
+    "react-markdown": "^10.1.0",
+    "recharts": "^3.10.1",
+    "remark-gfm": "^4.0.1"
   },
   "devDependencies": {
     "@tailwindcss/postcss": "^4",
+    "@types/cheerio": "^0.22.35",
     "@types/node": "^20",
     "@types/react": "^19",
     "@types/react-dom": "^19",
+    "dotenv": "^17.4.2",
     "eslint": "^9",
     "eslint-config-next": "16.2.12",
+    "pg": "^8.22.0",
     "tailwindcss": "^4",
     "typescript": "^5"
   }
